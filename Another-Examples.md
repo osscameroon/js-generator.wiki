@@ -107,89 +107,96 @@ div_____.appendChild(div____);
 # Example 2
 
 ```html
+<!DOCTYPE html>
 
- <div>
-  
-    <h1>Open Source Society Cameroon</h1>
-    
-    <p>jsgenerator : Translating from Html to Js</p>
-    
-    <h2>About</h2>
-    
-    <p>
-      
-          The goal is to generate Javascript from HTML following the JavaScript DOM structure. 
-          Sometimes, we forget how to use javascript to build dynamic web apps. 
-          Thus, the goal of this project is helping developers gaining time by producing javascript code as output based on html as input. 
-          This project will be very useful for beginners learning html and javascript.
-
-    </p>
-      
-    <p>
-      
-          The project is based on <a href="https://jsoup.org/">jsoup library, a java html parser</a> / <a href="https://github.com/jhy/jsoup/">Jsoup GitHub Repository</a> .It's all about using nodes to generate javascript.
-      
-    </p>
-      
-    <p>
-      
-          Actually, it's just a console program but gradually we will build a Maven/Gradle library then a web app translating from Html to Js, an app similar to  <a href="https://translate.google.com/">Google Translate</a>.
-
-    </p>
-      
-</div>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Sample</title>
+        <link rel="stylesheet" href="">
+    </head>
+    <body>
+        <div id="container">
+            <div id="header">
+                <h1>Sample</h1>
+                <img src="kanye.jpg" alt="kanye">
+            </div>
+            <div id="main">
+                <h2>Main</h2>
+                <p>This is the main content.</p>
+                <img src="" alt="">
+            </div>
+            <div id="footer">
+                <p>Copyright &copy; 2019</p>
+            </div>
+        </div>
+    </body>
+</html>
 
 ```
 
 ```javascript
 
+let title = document.createElement("title");
+title.appendChild(document.createTextNode("Sample "));
+
+let link = document.createElement("link");
+link.setAttribute("rel", "stylesheet");
+link.setAttribute("href", "");
+
+let meta = document.createElement("meta");
+meta.setAttribute("charset", "utf-8");
+
+let head = document.createElement("head");
+head.appendChild(meta);
+
 let h1 = document.createElement("h1");
-h1.appendChild(document.createTextNode("Open Source Society Cameroon "));
+h1.appendChild(document.createTextNode("Sample "));
 
-let p = document.createElement("p");
-p.appendChild(document.createTextNode("jsgenerator : Translating from Html to Js "));
-
-let h2 = document.createElement("h2");
-h2.appendChild(document.createTextNode("About "));
-
-let p_ = document.createElement("p");
-p_.appendChild(document.createTextNode("The goal is to generate Javascript from HTML following the JavaScript DOM structure. 
-          Sometimes, we forget how to use javascript to build dynamic web apps. 
-          Thus, the goal of this project is helping developers gaining time by producing javascript code as output based on html as input. 
-          This project will be very useful for beginners learning html and javascript. "));
-
-let a = document.createElement("a");
-a.setAttribute("href", "https://jsoup.org/");
-a.appendChild(document.createTextNode("jsoup library, a java html parser "));
-
-let a_ = document.createElement("a");
-a_.setAttribute("href", "https://github.com/jhy/jsoup/");
-a_.appendChild(document.createTextNode("Jsoup GitHub Repository "));
-
-let p__ = document.createElement("p");
-p__.appendChild(document.createTextNode("The project is based on "));
-p__.appendChild(a);
-p__.appendChild(document.createTextNode("/ "));
-p__.appendChild(a_);
-p__.appendChild(document.createTextNode(".It's all about using nodes to generate javascript. "));
-
-let a__ = document.createElement("a");
-a__.setAttribute("href", "https://translate.google.com/");
-a__.appendChild(document.createTextNode("Google Translate "));
-
-let p___ = document.createElement("p");
-p___.appendChild(document.createTextNode("Actually, it's just a console program but gradually we will build a Maven/Gradle library then a web app translating from Html to Js, an app similar to "));
-p___.appendChild(a__);
-p___.appendChild(document.createTextNode(". "));
+let img = document.createElement("img");
+img.setAttribute("src", "kanye.jpg");
+img.setAttribute("alt", "kanye");
 
 let div = document.createElement("div");
+div.setAttribute("id", "header");
 div.appendChild(h1);
-div.appendChild(p);
-div.appendChild(h2);
-div.appendChild(p_);
-div.appendChild(p__);
-div.appendChild(p___);
+div.appendChild(img);
 
+let h2 = document.createElement("h2");
+h2.appendChild(document.createTextNode("Main "));
+
+let p = document.createElement("p");
+p.appendChild(document.createTextNode("This is the main content. "));
+
+let img_ = document.createElement("img");
+img_.setAttribute("src", "");
+img_.setAttribute("alt", "");
+
+let div_ = document.createElement("div");
+div_.setAttribute("id", "main");
+div_.appendChild(h2);
+div_.appendChild(p);
+div_.appendChild(img_);
+
+let p_ = document.createElement("p");
+p_.appendChild(document.createTextNode("Copyright © 2019 "));
+
+let div__ = document.createElement("div");
+div__.setAttribute("id", "footer");
+div__.appendChild(p_);
+
+let div___ = document.createElement("div");
+div___.setAttribute("id", "container");
+div___.appendChild(div);
+div___.appendChild(div_);
+div___.appendChild(div__);
+
+let body = document.createElement("body");
+body.appendChild(div___);
+
+let html = document.createElement("html");
+html.appendChild(head);
+html.appendChild(body);
 
 ```
 
