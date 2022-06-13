@@ -1,4 +1,4 @@
-Given these HTML, these are JS we get respectively:
+Given these HTML codes, these are JS codes we get respectively:
 
 # Example 1
 
