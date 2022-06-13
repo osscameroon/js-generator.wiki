@@ -125,7 +125,7 @@ Secondly, we use our in-house parsing method named **parseElement** to start cre
     }
 
 ``` 
-Each Element object has its children so we are making a recursive call to generate JavaScript variables for all of them. Let's focus on the 2 most important lines of this method, we are calling 2 in-house methods that will go straight to the point:
+Each Element object has its children so we are making a recursive call to generate JavaScript variables for all of them. Let's focus on the 2 most important lines of this method, we are calling 2 another in-house methods that will go straight to the point:
 
 ```java
 
