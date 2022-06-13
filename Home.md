@@ -172,7 +172,7 @@ Here, we are creating the JavaScript variables and setting attributes:
 	 * Tag name should not contain _ TODO: Check that
 	 */
 
-	StringBuilder generatedCode = new StringBuilder(jsElement.getJsVariableDeclaration().getKeyword() + " " + tag
+	StringBuilder generatedCode = new StringBuilder(jsElement.getJSVariableDeclaration().getKeyword() + " " + tag
 		+ " = document.createElement(\"" + tag.replace("_", "") + "\");\n");
 
 	// attributes: attributes of the element
@@ -189,6 +189,29 @@ Here, we are creating the JavaScript variables and setting attributes:
     }
     
 ``` 
+To declare JS variables, we provide **let** or **var** thanks to this [enum](https://github.com/osscameroon/js-generator/blob/example/src/main/java/com/osscameroon/jsgenerator/model/JSVariableDeclaration.java): 
+
+```java
+public enum JSVariableDeclaration {
+
+    VAR("var"), LET("let");
+
+    JSVariableDeclaration(String keyword) {
+
+	this.keyword = keyword;
+
+    }
+
+    private String keyword;
+
+    public String getKeyword() {
+
+	return keyword;
+    }
+
+}
+``` 
+
 Here, we are appending children of type Node whether each child is an [Element](https://github.com/jhy/jsoup/blob/master/src/main/java/org/jsoup/nodes/Element.java) or [TextNode](https://github.com/jhy/jsoup/blob/master/src/main/java/org/jsoup/nodes/TextNode.java):
 
 ```java
@@ -256,7 +279,3 @@ Here, we are appending children of type Node whether each child is an [Element](
     }
     
 ``` 
-
-
-
-
