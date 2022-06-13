@@ -1,4 +1,4 @@
-# User Guide
+# How it works ?
 
 Welcome to the jsgenerator wiki!
 
