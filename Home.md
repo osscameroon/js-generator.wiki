@@ -6,6 +6,8 @@ Here you'll know more how it works under the hood.
 
 This project is built on top of [jsoup  library, a Java HTML parser](https://jsoup.org/) / [jsoup GitHub Repository](https://github.com/jhy/jsoup/). It's all about using Nodes to generate JavaScript. We invite you to have a look at how the [jsoup Node class](https://github.com/jhy/jsoup/blob/master/src/main/java/org/jsoup/nodes/Node.java) looks like.
 
+Jsoup turns HTML elements into Java Objects then JS Generator turns Java Objects into JavaScript variables.
+
 The core method here is the method named **convert** of [ConvertService interface](https://github.com/osscameroon/js-generator/blob/example/src/main/java/com/osscameroon/jsgenerator/service/ConvertService.java) implemented by [ConvertServiceImpl class](https://github.com/osscameroon/js-generator/blob/example/src/main/java/com/osscameroon/jsgenerator/service/ConvertServiceImpl.java):
 
 ```java
