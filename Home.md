@@ -34,6 +34,7 @@ The core method here is the method named **convert** of [ConvertService interfac
 
 	}
 
+/* Jsoup turns HTML elements into Java Objects */
 	Element htmlDoc = Jsoup.parse(content, "", Parser.xmlParser());
 
 	/*
