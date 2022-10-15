@@ -1,3 +1,8 @@
+# OUTDATED
+
+This wiki is related to the [code under the branch named anterior](https://github.com/osscameroon/js-generator/tree/anterior) but it is still useful to get a big picture.
+
+
 # How it works ?
 
 Welcome to the jsgenerator wiki!
